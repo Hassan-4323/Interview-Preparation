@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Static Website Practice</title>
+</head>
+<body>
+    
+    <h1 id="greetings">Welcom Guest</h1>
+    <p>Enter your name</p>
+
+    <input type="text" id="username" placeholder="e.g Hassan">
+
+    <button onclick="submitName()">Submit</button>
+    <button onclick="resetName()">Reset</button>
+
+    <script>
+        function submitName(){
+            let name = document.getElementById("username").value;
+            document.getElementById("greetings").textContent = "Welcome, " + name + "!";
+        }
+        function resetName(){
+            document.getElementById("username").value = " "
+            document.getElementById("greetings").textContent = "Welcome Guest"
+        }
+    </script>
+</body>
+</html>

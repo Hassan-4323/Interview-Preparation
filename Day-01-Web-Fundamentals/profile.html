@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+        }
+
+        #show{
+            padding: 10px 16px;
+            background: transparent;
+            border: 2px solid white;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hassan Jan</h1>
+    <p>Full Stack Developer</p>
+
+    <button id="show" onclick="toggleSkills()">Show Skills</button>
+
+    <p id="skills" hidden>REACT, EXPRESS, MONGODB, JAVASCRIPT</p>
+
+    <script>
+        function toggleSkills(){
+            const skills = document.getElementById("skills");
+            const show = document.getElementById("show");
+
+            skills.hidden = !skills.hidden
+            show.textContent = skills.hidden ? "Show Skill" : "Hide Skills"
+
+        }
+    </script>
+</body>
+</html>
